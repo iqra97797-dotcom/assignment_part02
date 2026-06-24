@@ -1,0 +1,44 @@
+.container6 {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    grid-template-rows: 80px 200px 100px 80px;
+    gap: 10px;
+    width: 100%;
+    max-width: 900px;
+}
+
+.container6 div {
+    background-color: #4caf50;
+    color: white;
+    border: 2px solid #000000;
+    font-weight: bold;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.box-header {
+    grid-column: 1 / 3;
+    grid-row: 1 / 2;
+}
+
+.box-nav {
+    grid-column: 1 / 2;
+    grid-row: 2 / 4;
+}
+
+.box-article {
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+}
+
+.box-ads {
+    grid-column: 2 / 3;
+    grid-row: 3 / 4;
+}
+
+.box-footer {
+    grid-column: 1 / 3;
+    grid-row: 4 / 5;
+}
